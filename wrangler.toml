@@ -1,0 +1,9 @@
+name = "owui-model-sync"
+main = "src/index.ts"
+compatibility_date = "2024-01-01"
+
+[triggers]
+crons = ["0 6 * * 1"]
+
+[observability]
+logs = { enabled = false, invocation_logs = true }
